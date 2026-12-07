@@ -3,6 +3,7 @@ layout: project
 title: MAE 3260 Analysis
 description: Systems Analysis
 technologies: [MATLAB]
+image: /assets/images/mae-3260-analysis/simulink-cover.png
 ---
 
 For our project we will model and stabilize an inverted pendulum, simulated as a rigid stick on a motor driven pivot generating an open-loop unstable system as gravity pushes the mass back down, away from vertical. We chose this system because linearizing it gives a simple two state model with an unstable RHP pole requiring feedback. We will derive the nonlinear and linearized models (ODEs, TFs, State Space) with parameters as assumed values of a representative stick and study how mass, length, and damping change the open-loop behavior. We will then design a PD controller to make the pendulum follow a target angle and show that it still leaves a small steady-state error. Next, we will add integral action to remove that error and to handle a constant disturbance torque. Finally, we will check the designs in Simulink on the nonlinear model.
